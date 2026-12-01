@@ -13,6 +13,8 @@ Construção, comparação de ferramentas e limites da interpolação polinomial
 
 - [interpolacao_explanatoria.ipynb](interpolacao_explanatoria.ipynb)
 
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joseluizdev123/calculo-numerico/blob/main/atividades/08-interpolacao-explanatoria/interpolacao_explanatoria.ipynb)
+
 ## Material da professora
 
 [Enunciado](https://github.com/rjlobosco/unifesp/blob/main/Atividade_Explanatoria_Interpolacao_Polinomial.ipynb)
