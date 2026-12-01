@@ -17,7 +17,7 @@ A data é a do primeiro envio ao GitHub, quando houver.
 | # | Atividade | Data | Material da professora | Arquivos | Executar |
 |---|---|---|---|---|---|
 | 1 | [Minha literatura matemática](atividades/01-literatura-matematica/) | — | — | [PDF](atividades/01-literatura-matematica/minha-literatura-matematica.pdf) | — |
-| 2 | [Bibliotecas e estruturas em Python](atividades/02-python-basico/) | — | — | [PDF](atividades/02-python-basico/bibliotecas-e-estruturas-python.pdf) | — |
+| 2 | [Stencil: bibliotecas e estruturas em Python](atividades/02-stencil/) | — | — | [PDF](atividades/02-stencil/stencil.pdf) | — |
 | 3 | [Erros numéricos: truncamento e arredondamento](atividades/03-erros-numericos/) | 26/08/2026 | [Aula 2](https://github.com/rjlobosco/unifesp/blob/main/Aula_02_Calculo_Numerico_Aluno.ipynb), [Aula 3](https://github.com/rjlobosco/unifesp/blob/main/aula_03_calculo_numerico_aluno.ipynb) | [Caderno](atividades/03-erros-numericos/erros_numericos.ipynb), [GIF](atividades/03-erros-numericos/nanocateter.gif), [Relatório geral](atividades/03-erros-numericos/relatorio-geral.png), [Respostas (PDF)](atividades/03-erros-numericos/respostas.pdf) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jferreira04-cloud/Calculo_num-rico_lobosco/blob/main/ATIVIDADE_COMPUTACIONAL_I.ipynb) |
 | 4 | [Estabilidade numérica e overflow](atividades/04-estabilidade-overflow/) | 02/09/2026 | [Aula 4](https://github.com/rjlobosco/unifesp/blob/main/Aula_4_Base_Numerica_Calculo_Numerico.ipynb) | [Caderno](atividades/04-estabilidade-overflow/estabilidade_overflow.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jferreira04-cloud/Calculo_num-rico_lobosco/blob/main/Atividade_2_C%C3%A1lculo_Num%C3%A9rico_Estabilidade__overflow.ipynb) |
 | 5 | [Animação interativa da eliminação de Gauss](atividades/05-animacao-gauss/) | 30/09/2026 | [Gauss e LU](https://github.com/rjlobosco/unifesp/blob/main/Sistemas_Lineares_Gauss_LU.ipynb) | [Caderno](atividades/05-animacao-gauss/animacao_eliminacao_gauss.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jferreira04-cloud/Calculo_num-rico_lobosco/blob/main/animacao_eliminacao_gauss.ipynb) |
@@ -34,7 +34,7 @@ A data é a do primeiro envio ao GitHub, quando houver.
 ├── requirements.txt
 └── atividades/
     ├── 01-literatura-matematica/
-    ├── 02-python-basico/
+    ├── 02-stencil/
     ├── 03-erros-numericos/
     ├── 04-estabilidade-overflow/
     ├── 05-animacao-gauss/

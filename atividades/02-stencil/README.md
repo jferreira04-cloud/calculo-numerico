@@ -1,4 +1,4 @@
-# 2. Bibliotecas e estruturas em Python
+# 2. Stencil: bibliotecas e estruturas em Python
 
 Anotações manuscritas de revisão de Python.
 
@@ -10,6 +10,6 @@ Anotações manuscritas de revisão de Python.
 
 ## Arquivo
 
-- [bibliotecas-e-estruturas-python.pdf](bibliotecas-e-estruturas-python.pdf)
+- [stencil.pdf](stencil.pdf)
 
 [← Voltar ao início](../../README.md)
