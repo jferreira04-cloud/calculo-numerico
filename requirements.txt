@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scipy
+sympy
+ipywidgets
+pillow
+jinja2
+jupyter
