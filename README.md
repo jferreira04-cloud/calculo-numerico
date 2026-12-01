@@ -59,4 +59,4 @@ jupyter notebook
 
 ## Tecnologias
 
-Python, NumPy, SciPy, SymPy, pandas, Matplotlib, ipywidgets e Google Colab.
+Python, NumPy, SciPy, pandas, Matplotlib, ipywidgets e Google Colab.
