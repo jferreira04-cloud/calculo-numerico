@@ -10,6 +10,14 @@ Atividades desenvolvidas na disciplina de **Cálculo Numérico** no segundo seme
 | **Docente** | Profa. Dra. Raquel Jahara Lobosco |
 | **Instituição** | UNIFESP, Instituto de Ciência e Tecnologia, São José dos Campos |
 
+## Site
+
+As aulas, as atividades corrigidas e os laboratórios interativos também estão em um site:
+
+**https://joseluizdev123.github.io/calculo-numerico-site/**
+
+O código do site fica em um repositório separado: [calculo-numerico-site](https://github.com/joseluizdev123/calculo-numerico-site).
+
 ## Atividades
 
 A data é a do primeiro envio ao GitHub, quando houver.
