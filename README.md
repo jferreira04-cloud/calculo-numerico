@@ -16,7 +16,11 @@ As aulas, as atividades corrigidas e os laboratórios interativos também estão
 
 **https://joseluizdev123.github.io/calculo-numerico-site/**
 
-Vídeo de apresentação do site (2 min, narrado por mim): [video/apresentacao-do-site.mp4](video/apresentacao-do-site.mp4)
+### Vídeo de apresentação (2 min, narrado por mim)
+
+[![Assistir ao vídeo de apresentação do site](video/capa.jpg)](https://joseluizdev123.github.io/calculo-numerico-site/video/apresentacao-do-site.mp4)
+
+Clique na imagem para assistir. O arquivo também está em [video/apresentacao-do-site.mp4](video/apresentacao-do-site.mp4).
 
 O código do site fica em um repositório separado: [calculo-numerico-site](https://github.com/joseluizdev123/calculo-numerico-site).
 
@@ -43,7 +47,8 @@ A data é a do primeiro envio ao GitHub, quando houver.
 ├── README.md
 ├── requirements.txt
 ├── video/
-│   └── apresentacao-do-site.mp4
+│   ├── apresentacao-do-site.mp4
+│   └── capa.jpg
 └── atividades/
     ├── 01-literatura-matematica/
     ├── 02-stencil/
